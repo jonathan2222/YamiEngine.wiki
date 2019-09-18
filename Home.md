@@ -1,6 +1,6 @@
 Welcome to the YamiEngine wiki!
 
-# Events
+### Events
 You can only subscribe to an event from a class. This is done like this:
 `EventManager::Get().Subscribe(this, %MyClass::MyFunction, level);`
 
